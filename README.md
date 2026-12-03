@@ -12,4 +12,4 @@ GitHub Pages sirve el archivo `index.html` desde la raíz de la rama `main`. El 
 
 ## Fuente
 
-El contenido de `index.html` conserva íntegramente el archivo `Derecho_Administrativo_completo.html` proporcionado.
+El contenido de `index.html` conserva íntegramente el archivo HTML proporcionado.
